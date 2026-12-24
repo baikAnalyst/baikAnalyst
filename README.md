@@ -53,7 +53,7 @@ Data engineer focused on data reliability, reconciliation and fraud detection.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/baikAnalyst/data-reliability-pipeline"><img src="https://raw.githubusercontent.com/baikAnalyst/data-reliability-pipeline/main/docs/images/dq_audit.png" alt="데이터 품질 검사 결과"></a>
+<a href="https://github.com/baikAnalyst/data-reliability-pipeline"><img src="https://raw.githubusercontent.com/baikAnalyst/data-reliability-pipeline/main/docs/images/webhook_incident_v4.png" alt="파이프라인 장애 알림"></a>
 
 ### [Data Reliability Pipeline](https://github.com/baikAnalyst/data-reliability-pipeline)
 
